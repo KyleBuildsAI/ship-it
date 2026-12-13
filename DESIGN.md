@@ -1,6 +1,6 @@
 # SHIP IT: Design Spec
 
-Status: v1.0 (2026-09-26). Owner: Kyle Coleman. Builder: Claude Code.
+Status: v1.0 (2026-09-26). Owner: Kyle. Builder: Claude Code.
 
 This document is the source of truth. If the code and this doc disagree, stop and ask Kyle which is right, then update this doc in the same PR.
 
